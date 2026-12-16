@@ -60,6 +60,9 @@ const ogImage = new URL(image ?? '/img/og-tgs.jpg', Astro.site).toString();
   <meta name="theme-color" content="#f0842c" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <slot name="head" />
+  <!-- Cloudflare Web Analytics -->
+  <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "158ae6450f544a3c824d07aeabc0c34b"}'></script>
+  <!-- End Cloudflare Web Analytics -->
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
