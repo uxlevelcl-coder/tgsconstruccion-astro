@@ -1,5 +1,5 @@
 ---
-title: "¿Cuánto cuesta remodelar un baño en Santiago? Precios 2026"
+title: "¿Cuánto cuesta remodelar un baño en Santiago? Precios 2027"
 description: "Rangos de precio por tipo de trabajo, cómo se reparte el presupuesto y cinco formas concretas de bajar el costo sin sacrificar calidad en el baño."
 date: 2026-07-01
 image: "/img/blog/cuanto-cuesta-remodelar-bano-santiago.webp"
@@ -42,9 +42,9 @@ La diferencia entre una cerámica de $8.000 el m² y un porcelanato de $35.000 p
 
 Incluye gasfiter, electricista, albañil, yesero y pintor. En Santiago, una remodelación completa requiere un equipo de dos a tres personas trabajando entre dos y cuatro semanas. La mano de obra calificada representa aproximadamente el 40% del costo total del proyecto.
 
-## Precios de referencia en Santiago (2026)
+## Precios de referencia en Santiago (2027)
 
-Para un baño de 4 a 5 m² en la Región Metropolitana, estos son los rangos que se manejan en el mercado durante 2026. Incluyen materiales y mano de obra:
+Para un baño de 4 a 5 m² en la Región Metropolitana, estos son los rangos que se manejan en el mercado durante 2027. Incluyen materiales y mano de obra:
 
 | Tipo de trabajo | Valor referencial |
 |---|---|

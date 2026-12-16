@@ -1,6 +1,6 @@
 ---
-title: "Remodelar una cocina pequeña: ideas y precios 2026"
-description: "Cómo ganar espacio en una cocina pequeña sin ampliar: distribución, muebles a medida, iluminación y los precios de referencia para Santiago en 2026."
+title: "Remodelar una cocina pequeña: ideas y precios 2027"
+description: "Cómo ganar espacio en una cocina pequeña sin ampliar: distribución, muebles a medida, iluminación y los precios de referencia para Santiago en 2027."
 date: 2026-09-28
 image: "/img/blog/remodelar-cocina-pequena-ideas-precios.webp"
 servicio:

@@ -1,6 +1,6 @@
 ---
 title: "Remodelación de cocinas en Santiago: diseños modernos"
-description: "Cocinas integradas, islas, cubiertas de cuarzo o porcelanato y las instalaciones de gas y electricidad que exige la normativa chilena. Guía práctica 2026."
+description: "Cocinas integradas, islas, cubiertas de cuarzo o porcelanato y las instalaciones de gas y electricidad que exige la normativa chilena. Guía práctica 2027."
 date: 2026-06-12
 image: "/img/blog/remodelacion-cocinas-santiago.webp"
 servicio:

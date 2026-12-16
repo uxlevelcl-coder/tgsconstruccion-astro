@@ -1,6 +1,6 @@
 ---
-title: "Remodelación de baños en Santiago: diseños e ideas 2026"
-description: "Tendencias, materiales y decisiones técnicas para remodelar un baño en Santiago: ventilación, iluminación, almacenaje y errores que conviene evitar."
+title: "Diseños de baños modernos en Santiago: ideas 2027"
+description: "Diseños de baños modernos en Santiago: tendencias, materiales, iluminación y almacenaje, y los errores que conviene evitar antes de empezar."
 date: 2026-06-17
 image: "/img/blog/remodelacion-de-banos-en-santiago-disenos-e-ideas-modernas.webp"
 servicio:
@@ -26,7 +26,7 @@ Más allá de la estética, remodelar el baño resuelve problemas que la mayorí
 - **Plusvalía.** Un baño actualizado es de las intervenciones que mejor se recuperan al vender o arrendar.
 - **Accesibilidad.** Ducha a piso, barras de apoyo y puertas más anchas permiten que el baño siga sirviendo con los años.
 
-## Tendencias en diseño de baños para 2026
+## Tendencias en diseño de baños para 2027
 
 El diseño de interiores en Santiago se movió hacia espacios funcionales con estética de spa. Estas son las tendencias que más se piden:
 

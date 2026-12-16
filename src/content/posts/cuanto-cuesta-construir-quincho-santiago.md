@@ -1,5 +1,5 @@
 ---
-title: "Cuánto cuesta construir un quincho en Santiago (2026)"
+title: "Cuánto cuesta construir un quincho en Santiago (2027)"
 description: "Rangos por tipo de quincho, qué incluye el presupuesto, qué factores suben el precio y cómo se decide entre un quincho abierto, equipado o cerrado."
 date: 2026-09-09
 image: "/img/blog/cuanto-cuesta-construir-quincho-santiago.webp"
@@ -13,7 +13,7 @@ relacionados:
 
 El quincho es el lugar donde la familia se junta, llegan los amigos y el asado se convierte en ceremonia. Cuando alguien decide [construir un quincho](/construccion-quinchos/) en su patio, aparecen dos preguntas al mismo tiempo: cuánto cuesta y por dónde se empieza.
 
-Esta guía responde las dos, con los rangos que se manejan en Santiago durante 2026.
+Esta guía responde las dos, con los rangos que se manejan en Santiago durante 2027.
 
 **Los precios son referenciales.** Cada patio es distinto y el valor final se define en una visita técnica, donde se ven las medidas reales, la pendiente y por dónde puede salir el humo.
 

@@ -1,5 +1,5 @@
 ---
-title: "Cuánto cuesta remodelar una cocina en Santiago (2026)"
+title: "Cuánto cuesta remodelar una cocina en Santiago (2027)"
 description: "Rangos de precio por tipo de trabajo, desglose por partida, qué se puede ahorrar y qué conviene no recortar al remodelar la cocina en Santiago."
 date: 2026-07-06
 image: "/img/blog/cuanto-cuesta-remodelar-cocina-santiago.webp"
@@ -13,7 +13,7 @@ relacionados:
 
 La cocina es el recinto donde el presupuesto se mueve más rápido: dos propuestas para la misma superficie pueden diferir al triple, y casi siempre la diferencia está en los muebles y en si se mueven o no las instalaciones.
 
-En esta guía están los rangos reales de Santiago para 2026, el desglose por partida y las decisiones que bajan el costo sin que la cocina quede incómoda.
+En esta guía están los rangos reales de Santiago para 2027, el desglose por partida y las decisiones que bajan el costo sin que la cocina quede incómoda.
 
 ## Factores que influyen en el precio
 
@@ -41,7 +41,7 @@ La diferencia entre un mesón de melamina y uno de granito o cuarzo puede tripli
 
 Si lo que se necesita es solo el **amoblado** —muebles, cubierta e instalación— y no la remodelación completa, ese trabajo lo hacemos en TGS Cocinas, el sitio especializado en cocinas a medida.
 
-## Precios de referencia en Santiago (2026)
+## Precios de referencia en Santiago (2027)
 
 Para una cocina de 6 a 10 m² en la Región Metropolitana, estos son los rangos que se manejan en el mercado durante 2026. Incluyen materiales y mano de obra:
 
