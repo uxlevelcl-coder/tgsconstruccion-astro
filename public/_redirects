@@ -24,5 +24,9 @@
 # Páginas vivas que no tienen equivalente en Astro
 /nuestros-servicios/            /  301
 /categoria/guias-y-consejos/    /blog/  301
+/categoria/*                    /blog/  301
+/etiqueta/*                     /blog/  301
+/tag/*                          /blog/  301
+/author/*                       /blog/  301
 /interiores/                    /  301
 /home/tgs-construccion-04/      /  301
